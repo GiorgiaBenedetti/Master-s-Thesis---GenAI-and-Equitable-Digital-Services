@@ -14,4 +14,4 @@ As the sole copyright holder, **Cognizant Technology Solutions Benelux B.V.** ma
 * The company possesses the right to use, modify, adapt, and run this prototype internally for commercial projects, internal workflows, or proprietary systems.
 * Because internal deployment does not constitute "distribution" under the terms of the GPL-3.0, the company is under no obligation to release or share any internal modifications made to this codebase.
 
-For external commercial licensing inquiries, please contact: **[viola.sarnelli@cognizant.com]**
+For external commercial licensing inquiries, please contact: **viola.sarnelli@cognizant.com or paula.martinez@cognizant.com**
